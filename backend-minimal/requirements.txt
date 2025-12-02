@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+authlib
+sqlalchemy
+psycopg2-binary
+python-dotenv
+PyJWT
